@@ -1,0 +1,22 @@
+.bmp-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.bmp-page::before {
+  content: "";
+  background: url('./clouds.gif') no-repeat center center fixed;
+  background-size: cover;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.bmp-content {
+  color: black;
+  padding-top: 4rem;
+}

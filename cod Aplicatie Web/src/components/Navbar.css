@@ -1,0 +1,21 @@
+/* src/components/Navbar.css */
+nav {
+    background-color: #333;
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin-right: 15px;
+}
+
+nav li a {
+    color: white;
+    text-decoration: none;
+}
